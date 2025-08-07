@@ -1,0 +1,25 @@
+# Sistema de Acompanhamento de Medição - Rezende Energia
+# Python 3.8+
+
+# Core Streamlit
+streamlit>=1.28.0
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Data Visualization
+plotly>=5.17.0
+
+# Excel File Processing
+openpyxl>=3.1.0
+xlsxwriter>=3.1.0
+
+# Date and Time Processing
+python-dateutil>=2.8.0
+
+# Optional: For better performance
+pyarrow>=12.0.0
+
+# Optional: For enhanced styling
+streamlit-aggrid>=0.3.4
